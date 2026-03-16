@@ -1,0 +1,73 @@
+body{
+    background:#eeeeee;
+    font-family:Arial;
+}
+
+.card{
+    width:500px;
+    margin:120px auto;
+    padding:35px;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.inputBox{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+input{
+    flex:1;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #ccc;
+    outline:none;
+}
+
+input:hover{
+    border:1px solid orange;
+}
+
+
+
+.inputBox button{
+    background:#2d74da;
+    color:white;
+}
+
+button{
+    padding:8px 14px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.taskRow{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 5px;
+    border-bottom:1px solid #ddd;
+}
+
+.buttons{
+    display:flex;
+    gap:10px;
+}
+
+.edit{
+    background:#ffa000;
+    color:white;
+}
+
+.delete{
+    background:#ff2a2a;
+    color:white;
+}
